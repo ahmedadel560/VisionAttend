@@ -1,0 +1,43 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data and databases
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Student photos and generated attendance data
+data/students/
+data/attendance/
+
+# Model weights and generated files
+models/*
+!models/.gitkeep
+*.onnx
+*.pth
+*.pt
+*.h5
+*.weights
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
